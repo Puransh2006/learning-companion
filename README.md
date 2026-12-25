@@ -13,6 +13,17 @@ Exam preparation from your own notes, syllabus and previous-year question papers
 - **Planner:** daily study plan across multiple exams
 - **Subjects:** a separate workspace for each course, saved in Google Drive
 
+## Screenshots
+
+### Chat
+![Chat tab](chat.jpg)
+
+### Quiz
+![Quiz tab](quiz.jpg)
+
+### Study planner
+![Planning tab](planning.jpg)
+
 ## How it works
 
 1. Upload notes, syllabus and PYQs.
