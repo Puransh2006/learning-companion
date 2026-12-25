@@ -16,13 +16,13 @@ Exam preparation from your own notes, syllabus and previous-year question papers
 ## Screenshots
 
 ### Chat
-![Chat tab](chat.jpg)
+![Chat tab]()
 
 ### Quiz
-![Quiz tab](quiz.jpg)
+![Quiz tab]()
 
 ### Study planner
-![Planning tab](planning.jpg)
+![Planning tab]()
 
 ## How it works
 
