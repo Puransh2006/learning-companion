@@ -52,3 +52,7 @@ Python, Gemini API, FAISS, Gradio, Tesseract OCR, pdf2image, ReportLab, Google C
 ## Author
 
 Ayush Kumar ([Puransh2006](https://github.com/Puransh2006))
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
