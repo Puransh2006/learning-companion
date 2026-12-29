@@ -39,9 +39,11 @@ Python, Gemini API, FAISS, Gradio, Tesseract OCR, pdf2image, ReportLab, Google C
 
 1. Open `Learning_Companion.ipynb` in Google Colab.
 2. Create a Gemini API key in Google AI Studio.
-3. In Colab **Secrets**, add it as `LEARNMATEAI_MODEL_KEY` and allow notebook access.
+3. In Colab **Secrets**, add `LEARNMATEAI_MODEL_KEY`, `LEARNMATEAI_APP_USERNAME`, and `LEARNMATEAI_APP_PASSWORD`; allow notebook access for each. Use a unique app password with at least 16 characters.
 4. Run all cells and allow the Google sign-in and Drive prompts.
-5. Open the Gradio link printed by the last cell.
+5. Open the Gradio link and sign in with the app username and password from Colab Secrets.
+
+The app has one owner-only login and uses that account for its workspace; the name entered in the app is only a display name. Set the app username to the key of an existing workspace to keep using its data. Anyone with the login credentials can access the Google Drive mounted by the notebook, so do not share them.
 
 ## Limitations
 
